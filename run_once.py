@@ -144,6 +144,10 @@ async def main():
     if not DRY_RUN and not (config.TELEGRAM_TOKEN and config.TELEGRAM_CHAT_ID):
         log.error("Faltan TELEGRAM_TOKEN / TELEGRAM_CHAT_ID (Secrets de GitHub o .env local)")
         sys.exit(1)
+    if os.getenv("TEST_TELEGRAM") == "true":   # botón "Run workflow" con test_telegram marcado
+        ok = await notify.send("✅ MemeRadar: prueba de Telegram desde GitHub Actions")
+        log.info("prueba de Telegram: %s", "OK" if ok else "FALLÓ (ver error arriba)")
+        sys.exit(0 if ok else 1)
     st = state.load()
     async with httpx.AsyncClient(headers={"User-Agent": "meme-radar/1.0"}) as client:
         await run(client, st)

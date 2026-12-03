@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/5 * * * *"   # cada 5 min (mínimo que permite GitHub; puede demorarse unos minutos)
   workflow_dispatch:          # botón "Run workflow" para probarlo a mano
+    inputs:
+      test_telegram:
+        description: "Solo mandar un mensaje de prueba a Telegram"
+        type: boolean
+        default: false
 
 # Necesario para que el workflow pueda commitear el estado (data/state.json y docs/alerts.json)
 permissions:
@@ -33,6 +38,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}   # opcional
+          TEST_TELEGRAM: ${{ inputs.test_telegram }}
         run: python run_once.py
 
       - name: Guardar estado (solo si cambió)

@@ -1,0 +1,43 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MemeRadar</title>
+<style>
+  body{font:14px system-ui;background:#111;color:#eee;margin:20px}
+  table{border-collapse:collapse;width:100%}
+  td,th{padding:6px 8px;border-bottom:1px solid #333;text-align:left;vertical-align:top}
+  a{color:#6cf} small{color:#999}
+  .scroll{overflow-x:auto}
+</style>
+<h2>MemeRadar <small id="u"></small></h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Riesgo<th>Token<th>Evento<th>Edad al alertar<th>Vol 24h<th>Liq<th>Holders<th>Top10<th>Notas<th>Hora</tr></thead>
+  <tbody id="b"></tbody>
+</table>
+</div>
+<p><small>Solo lectura de datos públicos. No es consejo financiero.</small></p>
+<script>
+// Escapa texto para no inyectar HTML desde nombres de tokens (vienen de internet).
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Solo se permiten links http(s) hacia el gráfico.
+const safeUrl = u => /^https:\/\//.test(u) ? u : '#';
+async function load() {
+  const r = await (await fetch('alerts.json?t=' + Date.now())).json();
+  document.getElementById('b').innerHTML = r.map(a => {
+    const h = (a.ts * 1000 - a.created_at) / 36e5;
+    return `<tr><td>${esc(a.risk)}
+      <td><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.name)} ($${esc(a.symbol)})</a>
+      <td>${esc(a.event)}
+      <td>${h < 1 ? Math.round(h * 60) + ' min' : h.toFixed(1) + ' h'}
+      <td>$${Math.round(a.volume_24h).toLocaleString()}
+      <td>$${Math.round(a.liquidity).toLocaleString()}
+      <td>${esc(a.holders ?? '?')}<td>${esc(a.top10 ?? '?')}%
+      <td>${esc(a.risk_notes)}
+      <td>${new Date(a.ts * 1000).toLocaleString()}`;
+  }).join('');
+  document.getElementById('u').textContent = 'actualizado ' + new Date().toLocaleTimeString();
+}
+load().catch(() => { document.getElementById('u').textContent = '(sin datos todavía)'; });
+setInterval(() => load().catch(() => {}), 60000);
+</script>

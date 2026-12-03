@@ -1,0 +1,7 @@
+# Una palabra clave por línea (se suman a las de RSS/partidos). Líneas con # se ignoran.
+messi
+barca
+champions
+final
+mundial
+worldcup

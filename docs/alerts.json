@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "mint": "35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump",
+  "ts": 1797551669.8634036,
+  "name": "ChristmASS",
+  "symbol": "CHRISTMASS",
+  "event": "christmas \u2192 Does being bottom of Premiership at Christmas mean you're doomed?",
+  "created_at": 1797539952000,
+  "volume_24h": 374277.22,
+  "liquidity": 23560.33,
+  "holders": 2623,
+  "top10": 16.1,
+  "risk": "\ud83d\udfe2",
+  "risk_notes": "",
+  "url": "https://dexscreener.com/solana/8nrxnarpbxb1zr7mdxvbvxbkttiujfzdgrvktvg3d6pt"
+ }
+]

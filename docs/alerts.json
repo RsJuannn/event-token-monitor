@@ -1,5 +1,20 @@
 [
  {
+  "mint": "HzQuef6ZCbZbyTCUk184LUi7ZeqhwYnws5UAnJnvpump",
+  "ts": 1797978486.8448842,
+  "name": "Christmas Ass Token",
+  "symbol": "CAT",
+  "event": "christmas \u2192 Top for Christmas but will 2027 deliver for Boro?",
+  "created_at": 1797977279000,
+  "volume_24h": 17386.8,
+  "liquidity": 24397.59,
+  "holders": 91,
+  "top10": 89.6,
+  "risk": "\ud83d\udd34",
+  "risk_notes": "top10 concentra 89.6%; Top 10 holders high ownership; Single holder ownership; Creator history of rugged tokens; High ownership",
+  "url": "https://dexscreener.com/solana/eazhs83rh86rpdvqks86cqckcekhsrrkwychzf2g14gr"
+ },
+ {
   "created_at": 1797889115000,
   "event": "christmas \u2192 Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
   "holders": 801,

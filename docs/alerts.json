@@ -1,5 +1,20 @@
 [
  {
+  "mint": "297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump",
+  "ts": 1798016829.7910585,
+  "name": "Aura Final Boss",
+  "symbol": "DOOM",
+  "event": "final \u2192 Palabra clave manual",
+  "created_at": 1798007275000,
+  "volume_24h": 394402.43,
+  "liquidity": 10881.09,
+  "holders": 2667,
+  "top10": 26.1,
+  "risk": "\ud83d\udfe2",
+  "risk_notes": "",
+  "url": "https://dexscreener.com/solana/2j8squerakr3wqch5iwhssesbes6m5rvcydjdhr2eyx9"
+ },
+ {
   "created_at": 1797977279000,
   "event": "christmas \u2192 Top for Christmas but will 2027 deliver for Boro?",
   "holders": 91,

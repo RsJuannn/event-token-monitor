@@ -1,5 +1,35 @@
 [
  {
+  "mint": "CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump",
+  "ts": 1798098742.533941,
+  "name": "Christmas",
+  "symbol": "Christmas",
+  "event": "christmas \u2192 Ex-midfielder Barton in prison for Christmas as bail refused",
+  "created_at": 1798081434000,
+  "volume_24h": 234561.93,
+  "liquidity": 5138.69,
+  "holders": 1777,
+  "top10": 33.4,
+  "risk": "\ud83d\udd34",
+  "risk_notes": "top10 33.4%; Creator history of rugged tokens; Low Liquidity",
+  "url": "https://dexscreener.com/solana/4d2awswzygka3sl7rnpnmwz1kqh9phynyqjhqndfpagw"
+ },
+ {
+  "mint": "3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump",
+  "ts": 1798098741.857496,
+  "name": "Christmas Coin",
+  "symbol": "Christmas",
+  "event": "christmas \u2192 Ex-midfielder Barton in prison for Christmas as bail refused",
+  "created_at": 1798096581000,
+  "volume_24h": 113822.61,
+  "liquidity": 2257.34,
+  "holders": 1557,
+  "top10": 17.8,
+  "risk": "\ud83d\udd34",
+  "risk_notes": "Low Liquidity",
+  "url": "https://dexscreener.com/solana/hfttbrxeyjzk1cle36f2iap2whzlafgnyh4u7dtjpu7x"
+ },
+ {
   "created_at": 1798007275000,
   "event": "final \u2192 Palabra clave manual",
   "holders": 2667,

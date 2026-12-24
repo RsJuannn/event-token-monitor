@@ -1,5 +1,20 @@
 [
  {
+  "mint": "Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump",
+  "ts": 1798144659.3311093,
+  "name": "Christmas Inu",
+  "symbol": "CI",
+  "event": "christmas \u2192 Ex-midfielder Barton in prison for Christmas as bail refused",
+  "created_at": 1798136315000,
+  "volume_24h": 388674.08,
+  "liquidity": 1211.43,
+  "holders": 170,
+  "top10": 0.2,
+  "risk": "\ud83d\udd34",
+  "risk_notes": "Low Liquidity",
+  "url": "https://dexscreener.com/solana/95pljkhvjethv89ger7capcwghbyxaawhpstiarfldeh"
+ },
+ {
   "created_at": 1798081434000,
   "event": "christmas \u2192 Ex-midfielder Barton in prison for Christmas as bail refused",
   "holders": 1777,

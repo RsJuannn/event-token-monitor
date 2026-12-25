@@ -1,18 +1,33 @@
 [
  {
-  "mint": "Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump",
-  "ts": 1798181890.452401,
+  "mint": "CLeEmbm6tqS9G34ukNk4fHoCY5fidDoWsDXBWcUUpump",
+  "ts": 1798208994.3414364,
   "name": "Christmas",
   "symbol": "Christmas",
   "event": "christmas \u2192 Ex-midfielder Barton in prison for Christmas as bail refused",
-  "created_at": 1798147194000,
-  "volume_24h": 28075.39,
-  "liquidity": 1413.17,
-  "holders": 585,
-  "top10": 2.6,
+  "created_at": 1798193612000,
+  "volume_24h": 53514.01,
+  "liquidity": 1508.07,
+  "holders": 756,
+  "top10": 9.2,
   "risk": "\ud83d\udd34",
   "risk_notes": "Low Liquidity",
-  "url": "https://dexscreener.com/solana/5dfdvhwi7yju3genxkgdsntgekyzzvkuj9hsbvy8gmo4"
+  "url": "https://dexscreener.com/solana/3bo3ju6hbnpb8aryjkqtdqbj9csuuqlwukpu2vswndco"
+ },
+ {
+  "created_at": 1798147194000,
+  "event": "christmas \u2192 Ex-midfielder Barton in prison for Christmas as bail refused",
+  "holders": 585,
+  "liquidity": 1413.17,
+  "mint": "Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump",
+  "name": "Christmas",
+  "risk": "\ud83d\udd34",
+  "risk_notes": "Low Liquidity",
+  "symbol": "Christmas",
+  "top10": 2.6,
+  "ts": 1798181890.452401,
+  "url": "https://dexscreener.com/solana/5dfdvhwi7yju3genxkgdsntgekyzzvkuj9hsbvy8gmo4",
+  "volume_24h": 28075.39
  },
  {
   "created_at": 1798155030000,

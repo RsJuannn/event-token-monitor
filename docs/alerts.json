@@ -1,5 +1,20 @@
 [
  {
+  "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
+  "ts": 1798506966.9129913,
+  "name": "Cuba Inu",
+  "symbol": "CI",
+  "event": "cuba \u2192 US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+  "created_at": 1798498537000,
+  "volume_24h": 460140.71,
+  "liquidity": 25616.01,
+  "holders": 4729,
+  "top10": 6.9,
+  "risk": "\ud83d\udfe2",
+  "risk_notes": "",
+  "url": "https://dexscreener.com/solana/acxe6ysfqf6qgv8evwwzcvvjm6kmwqxgzuptt1jihqge"
+ },
+ {
   "created_at": 1798250176000,
   "event": "christmas \u2192 Ex-midfielder Barton in prison for Christmas as bail refused",
   "holders": 483,
